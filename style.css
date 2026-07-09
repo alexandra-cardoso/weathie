@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=VT323&display=swap');
+
+body{
+    font-family: 'VT323', monospace;
+    height: 100vh;
+    color: white;
+    overflow: hidden;
+    background: linear-gradient(to bottom, #4f9efe 0%, #56eeff 100%);
+}
+
+.app-container {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+    align-items: center;
+}
+.search-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-image: url('./assets/inputs.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    image-rendering: pixelated;
+
+    padding: 15px 15px 15px 45px;
+    font-size: 28px;
+}
+
+#cityInput {
+    flex-grow: 1;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    font-family: 'VT323', monospace;
+    font-size: 28px;
+    text-align: left;
+    width: 150px;
+}
+#cityInput::placeholder{
+    color: rgba(255,255,255,0.7);
+}
+
+.forecast-section h3 {
+    margin: 10px 0;
+    font-size: 22px;
+    text-align: center;
+}
+.forecast-cards {
+    background-image: url('./assets/img1.png');
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    image-rendering: pixelated;
+    padding: 50px 20px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+.card {
+    font-size: 24px;
+    margin: 0px 10px;
+    white-space: nowrap;
+}
+
+.main-weather {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    text-align: center;
+    padding-top: 10px;
+}
+#temperatura {
+    font-size: 120px;
+    margin: 0 0 10px 0;
+    text-shadow: 4px 4px 0px rgba(0,0,0,0.2);
+}
+.main-weather p {
+    font-size: 20px;
+    margin-top: 5px;
+}

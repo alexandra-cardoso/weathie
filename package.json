@@ -1,0 +1,18 @@
+{
+  "name": "weathie",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^43.0.0"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2"
+  }
+}
